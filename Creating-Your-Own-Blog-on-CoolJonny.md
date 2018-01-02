@@ -1,6 +1,6 @@
 ## Who may create blog on CoolJonny?
 
-1. If you are a blogger, you may create your own blog to gather your audience of readers and share with them interesting and useful stories. To do this, on the top navigation panel click on “Blogs” and then click on an orange “Crate My Own Blog” button in the top right corner. Sign up and fill out all the necessary fields.
+1. If you are a blogger, you may create your own blog to gather your audience of readers and share with them interesting and useful stories. To do this, on the top navigation panel click on “Blogs” and then click on an orange “[Crate My Own Blog](https://cooljonny.com/blogs)” button in the top right corner. Sign up and fill out all the necessary fields.
 2. If you are already registered on CoolJonny as a service provider, you can also start blogging to tell your customers interesting stories and share experience about services you provide. To do this, either follow the steps described in #1 paragraph or go to sign in and on the top navigation panel click on the name of your company and then click on “My Blog.”
 
 ## What are the features of blogging on CoolJonny?
